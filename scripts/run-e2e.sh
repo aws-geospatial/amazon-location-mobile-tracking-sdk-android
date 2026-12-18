@@ -56,12 +56,13 @@ FEED_PID=$!
 trap 'kill "$FEED_PID" 2>/dev/null || true; adb shell cmd location providers remove-test-provider gps >/dev/null 2>&1 || true' EXIT
 sleep 2
 
-# Pass the test values as Gradle project properties through the environment,
-# so they never appear on a command line.
+# Pass the test values to Gradle as environment variables, which
+# e2e/app/build.gradle.kts forwards to the tests, so they never appear on a
+# command line.
 cd "$REPO_ROOT"
 env \
-  "ORG_GRADLE_PROJECT_android.testInstrumentationRunnerArguments.EXPECTED_LATITUDE=$LATITUDE" \
-  "ORG_GRADLE_PROJECT_android.testInstrumentationRunnerArguments.EXPECTED_LONGITUDE=$LONGITUDE" \
-  "ORG_GRADLE_PROJECT_android.testInstrumentationRunnerArguments.IDENTITY_POOL_ID=${IDENTITY_POOL_ID:-}" \
-  "ORG_GRADLE_PROJECT_android.testInstrumentationRunnerArguments.TRACKER_NAME=${TRACKER_NAME:-}" \
+  EXPECTED_LATITUDE="${LATITUDE}" \
+  EXPECTED_LONGITUDE="${LONGITUDE}" \
+  IDENTITY_POOL_ID="${IDENTITY_POOL_ID:-}" \
+  TRACKER_NAME="${TRACKER_NAME:-}" \
   ./gradlew --no-daemon -p e2e :app:connectedDebugAndroidTest -PtrackingSdkVersion="$SDK_VERSION" "$@"
