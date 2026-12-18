@@ -92,12 +92,12 @@ dependencies {
     implementation("androidx.work:work-runtime-ktx:2.9.1")
     implementation("com.google.code.gson:gson:2.11.0")
     implementation("androidx.datastore:datastore-preferences:1.1.1")
-    implementation("aws.sdk.kotlin:location:1.3.65")
+    implementation("aws.sdk.kotlin:location:1.3.112")
 
     if (findProject(":authSdk") != null) {
         implementation(project(":authSdk"))
     } else {
-        implementation("software.amazon.location:auth:1.1.0")
+        implementation("software.amazon.location:auth:1.1.2")
     }
 
     val roomVersion = "2.6.1"
@@ -111,7 +111,7 @@ dependencies {
     testImplementation("org.jetbrains.kotlin:kotlin-test:2.0.21")
     testImplementation("io.mockk:mockk:1.13.13")
     testImplementation("org.mockito:mockito-core:5.14.2")
-    testImplementation("aws.sdk.kotlin:aws-http:1.3.65")
+    testImplementation("aws.sdk.kotlin:aws-http:1.3.112")
 
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
