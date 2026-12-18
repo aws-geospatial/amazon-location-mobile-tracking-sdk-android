@@ -97,7 +97,7 @@ dependencies {
     if (findProject(":authSdk") != null) {
         implementation(project(":authSdk"))
     } else {
-        implementation("software.amazon.location:auth:1.1.0")
+        implementation("software.amazon.location:auth:1.1.2")
     }
 
     val roomVersion = "2.6.1"
