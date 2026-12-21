@@ -11,8 +11,8 @@ Add the following lines to the dependencies section of your build.gradle file in
 
 ``` gradle
 implementation("software.amazon.location:tracking:1.0.0")
-implementation("software.amazon.location:auth:1.1.0")
-implementation("aws.sdk.kotlin:location:1.3.65")
+implementation("software.amazon.location:auth:1.1.3")
+implementation("aws.sdk.kotlin:location:1.3.112")
 ```
 
 ## Functions
