@@ -37,7 +37,7 @@ dependencies {
   androidTestImplementation("software.amazon.location:tracking:$trackingSdkVersion")
   // The tracking SDK takes its credentials from the auth SDK, as the README
   // shows, and the app brings the AWS SDK client it uses.
-  androidTestImplementation("software.amazon.location:auth:1.1.2")
+  androidTestImplementation("software.amazon.location:auth:1.1.3")
   androidTestImplementation("aws.sdk.kotlin:location:1.3.112")
   androidTestImplementation("androidx.test:runner:1.6.2")
   androidTestImplementation("androidx.test:rules:1.6.1")
