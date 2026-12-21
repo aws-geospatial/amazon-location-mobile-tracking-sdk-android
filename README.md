@@ -10,7 +10,7 @@ Check the latest version of [auth SDK](https://mvnrepository.com/artifact/softwa
 Add the following lines to the dependencies section of your build.gradle file in Android Studio:
 
 ``` gradle
-implementation("software.amazon.location:tracking:1.0.0")
+implementation("software.amazon.location:tracking:1.0.2")
 implementation("software.amazon.location:auth:1.1.3")
 implementation("aws.sdk.kotlin:location:1.3.112")
 ```

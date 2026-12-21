@@ -1,3 +1,10 @@
+# 1.0.2
+
+### ✨ Features and improvements
+
+- Updated `software.amazon.location:auth` dependency from `1.1.0` to `1.1.3`
+- Updated the AWS SDK for Kotlin `location` dependency from `1.3.65` to `1.3.112`
+
 # 1.0.1
 
 ### ✨ Features and improvements
