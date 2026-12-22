@@ -7,10 +7,12 @@ These utilities help you when making [Amazon Location Service](https://aws.amazo
 This tracking SDK works with the overall AWS SDK and the Amazon Location Authentication SDK. All SDKs are published to Maven Central.
 Check the latest version of [auth SDK](https://mvnrepository.com/artifact/software.amazon.location/auth) and [tracking SDK](https://mvnrepository.com/artifact/software.amazon.location/tracking) on Maven Central.
 
+Version 2.0.0 and later need Kotlin 2.3 or later and a minimum Android version of API level 24.
+
 Add the following lines to the dependencies section of your build.gradle file in Android Studio:
 
 ``` gradle
-implementation("software.amazon.location:tracking:1.0.2")
+implementation("software.amazon.location:tracking:2.0.0")
 implementation("software.amazon.location:auth:2.0.0")
 implementation("aws.sdk.kotlin:location:1.9.61")
 ```

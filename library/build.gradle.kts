@@ -20,7 +20,7 @@ mavenPublishing {
     publishToMavenCentral(automaticRelease = true)
     signAllPublications()
 
-    coordinates("software.amazon.location", "tracking", "1.0.2")
+    coordinates("software.amazon.location", "tracking", "2.0.0")
 
     pom {
         name.set("Amazon Location Service Mobile Tracking SDK for Android")
