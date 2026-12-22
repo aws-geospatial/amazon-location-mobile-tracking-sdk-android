@@ -1,3 +1,16 @@
+# 2.0.0
+
+### ⚠ Breaking changes
+
+- Apps now need Kotlin 2.3 or later. The SDK is built with Kotlin 2.4.21, and so is the AWS SDK for Kotlin version it depends on.
+- The minimum supported Android version is now Android 7.0 (API level 24), the AWS SDK for Kotlin's minimum. It was API level 21.
+- Updated `software.amazon.location:auth` from `1.1.3` to `2.0.0`, which has the same requirements.
+- Updated the AWS SDK for Kotlin `location` dependency from `1.3.112` to `1.9.61`. Apps that use the AWS SDK for Kotlin should move to `1.9.61` or later.
+
+### ✨ Features and improvements
+
+- Updated Room from `2.6.1` to `2.8.5`. The database schema is unchanged.
+
 # 1.0.2
 
 ### ✨ Features and improvements
