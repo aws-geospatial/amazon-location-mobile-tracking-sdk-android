@@ -1,6 +1,5 @@
 plugins {
   id("com.android.library")
-  id("org.jetbrains.kotlin.android")
 }
 
 // A version is required to declare the dependency. When the parent build
@@ -9,7 +8,7 @@ val trackingSdkVersion = providers.gradleProperty("trackingSdkVersion").orNull?.
 
 android {
   namespace = "software.amazon.location.tracking.e2e"
-  compileSdk = 34
+  compileSdk = 37
 
   defaultConfig {
     minSdk = 24
@@ -28,8 +27,11 @@ android {
     targetCompatibility = JavaVersion.VERSION_1_8
   }
 
-  kotlinOptions {
-    jvmTarget = "1.8"
+}
+
+kotlin {
+  compilerOptions {
+    jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_1_8)
   }
 }
 
@@ -37,8 +39,8 @@ dependencies {
   androidTestImplementation("software.amazon.location:tracking:$trackingSdkVersion")
   // The tracking SDK takes its credentials from the auth SDK, as the README
   // shows, and the app brings the AWS SDK client it uses.
-  androidTestImplementation("software.amazon.location:auth:1.1.3")
-  androidTestImplementation("aws.sdk.kotlin:location:1.3.112")
+  androidTestImplementation("software.amazon.location:auth:2.0.0")
+  androidTestImplementation("aws.sdk.kotlin:location:1.9.61")
   androidTestImplementation("androidx.test:runner:1.6.2")
   androidTestImplementation("androidx.test:rules:1.6.1")
   androidTestImplementation("androidx.test.ext:junit:1.2.1")
